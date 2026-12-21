@@ -1,5 +1,7 @@
 # ZA Recomp Editor
 
+**Optional game mod: [Mega Manual 0.2.1](mods/mega-manual/README.md)** — [Download the mod ZIP](https://github.com/eep0x10/zarecomp-editor/releases/download/mega-manual-v0.2.1/MegaManual-0.2.1.zip). Fixes Mega activation with an empty energy gauge, supports multiple party Megas and manual reversion. Separate from the save editor; tested with game 2.0.0 and ZA Recomp 0.1.33.
+
 **A portable Pokémon Legends: Z-A save workbench for ZA Recomp — version 2.2.0.** Browse your party and boxes, edit detailed Pokémon data and create custom additions in one dark acrylic workspace. The Windows EXE opens a private local browser interface; its header shows the running host version.
 
 **2.1.1 fix:** applying an Alpha plan now preserves the Pokémon identity and artwork in the inspector. Null API fields mean “keep the current value”; only actual planned changes are applied. [Fix evidence](docs/audits/2026-11-13-alpha-preview.md).

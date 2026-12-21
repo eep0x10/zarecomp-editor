@@ -1,5 +1,7 @@
 # ZA Recomp Editor — Español
 
+**Mod opcional: [Mega Manual 0.2.1](mods/mega-manual/README.md)** — [Descargar ZIP del mod](https://github.com/eep0x10/zarecomp-editor/releases/download/mega-manual-v0.2.1/MegaManual-0.2.1.zip). Corrige la activación con energía vacía, permite varias Megas en el equipo y volver a la forma normal con el mismo botón. Instalación separada del editor; probado con el juego 2.0.0 y ZA Recomp 0.1.33.
+
 **Editor portátil de partidas de Pokémon Legends: Z-A para ZA Recomp — versión 2.2.0.** Equipo, cajas, creación y edición detallada en una única interfaz web local, oscura y acrílica, con copia de seguridad automática. El encabezado muestra la versión del host en ejecución.
 
 **Corrección 2.1.1:** aplicar un plan Alfa conserva la identidad y la imagen del Pokémon. Los campos nulos de la API significan “mantener el valor actual”; solo se aplican cambios reales. [Evidencia de la corrección](docs/audits/2026-11-13-alpha-preview.md).
